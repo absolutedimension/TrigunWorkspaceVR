@@ -1,0 +1,25 @@
+{
+    "meshes": [
+        "Trousers",
+        "Shirt",
+        "CC_Base_Body",
+        "Hair_Base",
+        "Real_Hair",
+        "CC_Base_EyeOcclusion",
+        "CC_Base_Teeth",
+        "Jacket",
+        "Heels",
+        "Bang",
+        "Bun",
+        "CC_Base_TearLine",
+        "Female_Angled",
+        "CC_Base_Tongue",
+        "CC_Base_Eye"
+    ],
+    "armatures": [
+        "Armature"
+    ],
+    "potential_mapping": {
+        "skin": "CC_Base_Body"
+    }
+}

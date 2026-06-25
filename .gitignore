@@ -1,0 +1,47 @@
+# Android / Gradle
+.gradle/
+build/
+*.apk
+*.aab
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keys & secrets — NEVER commit
+*.jks
+*.keystore
+CLAUDE.md
+lllama_details.txt
+upload_tomqdh.md
+
+# Node
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Blender binary / large outputs
+*.blend1
+*.blend
+output/
+Skybox AI Asset Sample Pack/
+Blender city lego/
+AvatarInstall/
+
+# Large 3D assets (use Git LFS or external storage)
+app/src/main/assets/
+.DS_Store
+.gradle_home/
+
+# Logs & temp
+*.log
+log.txt
+logcat.txt
+logcat_full.txt
+transcript.txt

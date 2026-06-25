@@ -1,0 +1,11 @@
+{
+    "status": "success",
+    "organs_processed": [
+        "heart",
+        "lungs",
+        "brain",
+        "liver_placeholder",
+        "kidneys_placeholder",
+        "stomach_placeholder"
+    ]
+}

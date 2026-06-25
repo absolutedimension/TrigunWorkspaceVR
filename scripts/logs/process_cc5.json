@@ -1,0 +1,8 @@
+{
+    "status": "success",
+    "files": [
+        "skin.glb",
+        "skeleton.glb",
+        "muscles.glb"
+    ]
+}
